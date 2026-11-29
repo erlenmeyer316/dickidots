@@ -1,0 +1,25 @@
+
+# request matchbox to Exit
+alt + shift + e
+  ~/.matchbox/scripts/power
+
+# page to next Window
+alt + Tab
+  matchbox-remote -next
+
+# page to revious Window
+alt + shift + Tab
+  matchbox-remote -prev
+
+# show desktop
+#matchbox-remote -desktop
+alt + shift + q
+  close
+
+alt + space
+	dmenu_run -fn 'JetBrainsMono Nerd Font 10' -nb '#050907' -nf '#55E17A' -sb '#0B1410' -sf '#A0FFB2' 
+
+# launch terminal
+alt + Return
+  ~/.matchbox/scripts/launchterm
+

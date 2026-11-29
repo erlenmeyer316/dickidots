@@ -1,0 +1,6 @@
+apt:build-essential
+apt:libx11-dev
+apt:libxft-dev
+apt:libxinerama-dev
+apt:libfreetype-dev
+apt:libfontconfig1-dev

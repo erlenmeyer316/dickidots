@@ -4,4 +4,6 @@ apt:xinit
 apt:xterm
 apt:xclip
 apt:xsel
+apt:arandr
 apt:sxhkd
+apt:feh

@@ -84,7 +84,6 @@ list_profile_dependencies() {
 }
 
 resolve_profiles() {
-  print_always "${1}"
   if [[ -z "${1}" ]]; then
     print_always "Error:${FUNCNAME[0]}:Missing parameter: No profile given."
     exit 1

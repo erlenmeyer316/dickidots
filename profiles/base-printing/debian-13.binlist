@@ -1,0 +1,11 @@
+apt:cups
+apt:cups-client
+apt:cups-filters
+apt:cups-browsed
+apt:avahi-daemon
+apt:ipp-usb
+apt:printer-driver-cups-pdf
+apt:system-config-printer
+apt:sane-utils
+apt:sane-airscan
+apt:simple-scan

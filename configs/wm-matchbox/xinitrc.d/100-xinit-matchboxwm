@@ -1,0 +1,9 @@
+#!/bin/bash
+
+feh --bg-fill ~/.matchbox/wallpaper/default.jpg &
+
+# sxhkd
+pkill -x sxhkd
+sxhkd -c ~/.matchbox/sxhkd/sxhkdrc &
+
+exec matchbox-window-manager -use_titlebar no

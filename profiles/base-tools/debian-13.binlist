@@ -33,3 +33,5 @@ apt:gcc
 apt:python3
 apt:pip
 apt:pipx
+apt:acpid
+apt:ueberzug

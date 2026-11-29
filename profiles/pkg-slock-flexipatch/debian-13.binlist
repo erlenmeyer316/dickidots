@@ -1,0 +1,4 @@
+apt:build-essential
+apt:libxrandr-dev
+apt:libimlib2-dev
+apt:libx11-dev

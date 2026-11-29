@@ -1,0 +1,4 @@
+apt:build-essential
+apt:libx11-dev
+apt:libxft-dev
+apt:libxinerama-dev

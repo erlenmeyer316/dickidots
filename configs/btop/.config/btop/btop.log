@@ -16,3 +16,6 @@
 2026/11/20 (17:41:30) | ===> btop++ v.1.3.2
 2026/11/20 (17:41:30) | ERROR: No tty detected!
 btop++ needs an interactive shell to run.
+
+2026/11/29 (13:23:46) | ===> btop++ v.1.3.2
+2026/11/29 (13:23:46) | WARNING: Failed to join _runner thread on exit!
