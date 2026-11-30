@@ -11,10 +11,14 @@ alt + Tab
 alt + shift + Tab
   matchbox-remote -prev
 
-# show desktop
-#matchbox-remote -desktop
+alt + l
+  slock
+
 alt + shift + q
-  close
+  wmctrl -c :ACTIVE:
+
+alt + Escape
+	pkill -USR1 -x sxhkd; notify-send 'sxhkd' 'Reloaded config'
 
 alt + space
 	dmenu_run -fn 'JetBrainsMono Nerd Font 10' -nb '#050907' -nf '#55E17A' -sb '#0B1410' -sf '#A0FFB2' 

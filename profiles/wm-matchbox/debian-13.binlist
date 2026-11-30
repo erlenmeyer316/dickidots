@@ -4,3 +4,6 @@ apt:matchbox-desktop
 apt:matchbox-panel
 apt:matchbox-panel-manager
 apt:matchbox-keyboard
+apt:lemonbar
+apt:qutebrowser
+apt:wmctrl

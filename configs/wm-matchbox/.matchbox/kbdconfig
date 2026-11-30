@@ -10,12 +10,13 @@
 
 #<Alt>n=next
 #<Alt>p=prev
-#<Alt>c=close
-#<Alt>d=desktop
-#<Alt>m=!matchbox-remote -mbmenu
+#<alt>e=./scripts/power
+#<alt>q=close
+#<alt>h=desktop
+#<alt>m=!matchbox-remote -mbmenu
 
 ### App launching.
-
+#<Alt><enter>=!st
 #<ctrl><alt>x=!xterm
 #<ctrl><alt>r=!rxvt
 

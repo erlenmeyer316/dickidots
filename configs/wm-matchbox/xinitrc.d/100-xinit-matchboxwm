@@ -6,4 +6,4 @@ feh --bg-fill ~/.matchbox/wallpaper/default.jpg &
 pkill -x sxhkd
 sxhkd -c ~/.matchbox/sxhkd/sxhkdrc &
 
-exec matchbox-window-manager -use_titlebar no
+exec matchbox-window-manager -use_titlebar no -use_desktop_mode decorated
