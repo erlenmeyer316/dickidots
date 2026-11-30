@@ -1,6 +1,6 @@
 #!/bin/bash
 
-feh --bg-fill ~/.matchbox/wallpaper/default.jpg &
+feh --bg-fill ~/wallpapers/matches-minimal.jpg &
 
 # sxhkd
 pkill -x sxhkd
