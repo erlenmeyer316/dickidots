@@ -1,0 +1,12 @@
+left: if there are 2 or more windows open show nerd font glyph eb23, otherwise show no glyph
+
+
+center: focused window title
+
+
+right: show nerd font glyph f4bc followed by the current cpu usage across all cores as a percentage 
+       show nerd font glyph efc5 followed by the current ram usage as a percentage
+       if the device has a bluetooth connection show nerd font glyph f00af, otherwise show no glyph
+       if the device has a wifi connection show nerd font glyph f05a9, otherwise show no glyph
+       show nerd font glyph f073 followed by the current date in the following format MM/DD/YYYY
+       show nerd font glyph f017 followed by the current time in the following format HH:MM AM/PM
