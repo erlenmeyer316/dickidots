@@ -1,0 +1,6 @@
+#!/bin/bash
+
+#thanks to user "ninian" on the Arch Linux forums
+#source: https://bbs.archlinux.org/viewtopic.php?id=211638
+wmctrl -R $(wmctrl -l | cut -c $((${#HOSTNAME} + 16))- | dmenu -fn 'JetBrainsMono Nerd Font 10' -nb '#050907' -nf '#55E17A' -sb '#0B1410' -sf '#A0FFB2' -i -p "Window")
+

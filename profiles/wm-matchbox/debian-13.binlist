@@ -5,4 +5,3 @@ apt:matchbox-panel
 apt:matchbox-panel-manager
 apt:matchbox-keyboard
 apt:qutebrowser
-apt:wmctrl

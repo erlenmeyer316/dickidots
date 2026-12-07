@@ -1,5 +1,5 @@
 #!/bin/bash
-
+xrdb -merge ~/.Xresources
 feh --bg-fill ~/wallpapers/matches-blue.jpg &
 
 # sxhkd
@@ -7,7 +7,7 @@ pkill -x sxhkd
 sxhkd -c ~/.matchbox/sxhkd/sxhkdrc &
 
 ~/.matchbox/lemonbar/bar.sh | lemonbar -g x24 \
-  -f "JetBrainsMonoNerdFontMono:size=13" -f "JetBrainsMonoNerdFontMono:size=15" \
+  -f "Symbols Nerd Font Mono:size=12:antialias=true" -f "JetBrainsMono Nerd Font Mono:size=12:antialias=true" \
   -B "#111111" -F "#dddddd" &
 
 exec matchbox-window-manager -use_titlebar no -use_desktop_mode decorated

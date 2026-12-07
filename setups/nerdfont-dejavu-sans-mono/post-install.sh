@@ -42,7 +42,7 @@ fonts=(
 )
 
 # Font version and directories
-FONT_VERSION="v3.4.0"
+FONT_VERSION="v3.5.1"
 FONTS_DIR="$HOME/.local/share/fonts"
 TEMP_DIR="/tmp/nerdfonts_install_$$" # Using PID to avoid conflicts
 

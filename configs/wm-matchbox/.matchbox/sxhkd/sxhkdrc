@@ -11,6 +11,9 @@ alt + Tab
 alt + shift + Tab
   matchbox-remote -prev
 
+alt + w
+  ~/.matchbox/scripts/window_switcher
+
 alt + l
   slock
 
@@ -25,5 +28,4 @@ alt + space
 
 # launch terminal
 alt + Return
-  ~/.matchbox/scripts/launchterm
-
+  st

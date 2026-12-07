@@ -5,7 +5,7 @@ apt:xterm
 apt:xclip
 apt:xsel
 apt:arandr
-apt:xprop
 apt:xdotool
 apt:sxhkd
 apt:feh
+apt:wmctrl

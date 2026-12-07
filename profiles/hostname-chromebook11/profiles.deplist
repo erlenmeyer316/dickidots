@@ -5,4 +5,5 @@ base-printing
 base-storage
 base-tools
 base-xorg
+pkg-syncthing-official
 wm-matchbox
