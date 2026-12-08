@@ -35,3 +35,4 @@ apt:pip
 apt:pipx
 apt:acpid
 apt:ueberzug
+apt:upower
