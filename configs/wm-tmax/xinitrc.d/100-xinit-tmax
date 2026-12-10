@@ -1,0 +1,10 @@
+#!/bin/bash
+xrdb -merge ~/.matchbox/wm-tmax/.Xresources
+
+# sxhkd
+pkill -x sxhkd
+sxhkd -c ~/.matchbox/wm-tmax/sxhkd/sxhkdrc &
+
+st -e tmux &
+
+exec matchbox-window-manager -use_titlebar no -use_desktop_mode decorated

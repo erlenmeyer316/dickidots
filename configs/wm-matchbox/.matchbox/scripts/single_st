@@ -1,5 +1,0 @@
-if pgrep -x st >/dev/null; then
-  exit 0
-else
-  st &
-fi

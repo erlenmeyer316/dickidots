@@ -1,0 +1,12 @@
+##!/bin/bash
+# Requires: dmenu, x11(will not work properly on Wayland)
+
+choice=$(printf "Shutdown\nReboot\nLock\nLogout\n" | dmenu -fn 'JetBrainsMono Nerd Font 10' -nb '#050907' -nf '#55E17A' -sb '#0B1410' -sf '#A0FFB2' -i -p "Session")
+
+case "$choice" in
+  Shutdown) systemctl poweroff ;;
+  Reboot) systemctl reboot ;;
+  Lock) slock ;;
+  Logout) matchbox-remote -exit ;;
+  *) exit 0 ;;
+esac

@@ -36,3 +36,4 @@ apt:pipx
 apt:acpid
 apt:ueberzug
 apt:upower
+apt:elinks

@@ -1,0 +1,9 @@
+
+alt + shift + q
+  ~/.matchbox/wm-tmax/scripts/power
+
+alt + shift + l
+  slock
+
+alt + Escape
+  ~/.matchbox/wm-tmax/scripts/single_st

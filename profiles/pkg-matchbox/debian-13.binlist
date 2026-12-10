@@ -1,0 +1,6 @@
+apt:matchbox-common
+apt:matchbox-window-manager
+apt:matchbox-desktop
+apt:matchbox-panel
+apt:matchbox-panel-manager
+apt:matchbox-keyboard

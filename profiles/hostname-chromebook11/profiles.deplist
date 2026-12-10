@@ -6,5 +6,6 @@ base-storage
 base-tools
 base-xorg
 pkg-syncthing-official
-wm-matchbox
+wm-modal
 wm-tmux
+wm-tmax
