@@ -1,6 +1,6 @@
 #!/bin/bash
 xrdb -merge ~/.matchbox/wm-modal/.Xresources
-#feh --bg-fill ~/wallpapers/matches-blue.jpg &
+feh --bg-fill ~/.matchbox/wm-modal/wallpaper/green-haze.png &
 
 # sxhkd
 pkill -x sxhkd
