@@ -6,7 +6,7 @@ feh --bg-fill ~/.matchbox/wm-modal/wallpaper/green-haze.png &
 pkill -x sxhkd
 sxhkd -c ~/.matchbox/wm-modal/sxhkd/sxhkdrc &
 
-~/.matchbox/wm-modal/lemonbar/bar.sh | lemonbar -g x24 \
+~/.matchbox/wm-modal/lemonbar/bar-minimal.sh | lemonbar -g x24 \
   -f "Symbols Nerd Font Mono:size=12:antialias=true" -f "JetBrainsMono Nerd Font Mono:size=12:antialias=true" \
   -B "#111111" -F "#dddddd" &
 

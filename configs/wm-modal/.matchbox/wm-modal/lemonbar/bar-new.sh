@@ -106,10 +106,10 @@ power_status() {
     awk -F': *' '/percentage:/ { print $2; exit }')
   remaining=$(printf '%s\n' "$info" |
     awk -F': *' '/time to empty:/ { print $2; exit }')
-  on_battery=$(upower -i /org/freedesktop/UPower 2>/dev/null |
-    awk -F': *' '/on-battery:/ { print $2; exit }')
+  power_state=$(upower -i "$(upower -e | grep battery_)" | grep -i "state" 2>/dev/null |
+    awk -F': *' '/state:/ { print $2; exit }')
 
-  if [ "$on_battery" = yes ]; then
+  if [ "$power_state" != "charging" ]; then
     printf 'battery %s' "${pct:-?}"
     [ -n "$remaining" ] && printf ' · %s' "$remaining"
   else
@@ -118,6 +118,7 @@ power_status() {
 }
 
 weather() {
+  WEATHER_LOCATION="Canal%20Winchester%20Ohio"
   [ -n "${WEATHER_LOCATION:-}" ] || {
     printf 'unavailable'
     return
@@ -128,3 +129,30 @@ weather() {
     "https://wttr.in/${WEATHER_LOCATION}" 2>/dev/null ||
     printf 'unavailable'
 }
+
+echo "Weather: "
+weather
+echo ""
+echo "Power: "
+power_status
+echo ""
+echo "Audio Output: "
+audio_output
+echo ""
+echo "Volume: "
+volume
+echo ""
+echo "Wifi State: "
+wifi_state
+echo ""
+echo "Bluetooth State: "
+bluetooth_state
+echo ""
+echo "Date Time: "
+date_time
+echo ""
+echo "Window Title: "
+window_title
+echo ""
+echo "Window Count: "
+window_count

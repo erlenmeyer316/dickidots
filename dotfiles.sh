@@ -7,7 +7,7 @@ source "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/lib/profiles.sh"
 source "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/lib/configs.sh"
 source "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/lib/installs.sh"
 source "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/lib/setups.sh"
-#source "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/lib/doctor.sh"
+source "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/lib/doctor.sh"
 
 finish_msg() {
   if file_exists "$HOME/.profile"; then
@@ -188,13 +188,15 @@ cmd_new() {
 
 }
 
-#cmd_doctor() {
-#  if [ -z "$SUBCOMMAND" ]; then
-#  fi
-#
-#  if [ "$SUBCOMMAND" == "fix" ]; then
-#  fi
-#}
+cmd_doctor() {
+  if [ -z "$SUBCOMMAND" ]; then
+    doctor_status
+  fi
+
+  if [ "$SUBCOMMAND" == "fix" ]; then
+    doctor_fix
+  fi
+}
 
 _prog_name() {
   basename "${BASH_SOURCE[0]:-$0}"
@@ -483,9 +485,9 @@ while [[ $# -gt 0 ]]; do
   esac
 done
 
-if [ "$COMMAND" = "apply" ] || [ "$COMMAND" = "remove" ] || [ "$COMMAND" = "describe" ]; then  
+if [ "$COMMAND" = "apply" ] || [ "$COMMAND" = "remove" ] || [ "$COMMAND" = "describe" ]; then
   if [ -z "$PROFILE" ]; then
-     PROFILE=$DEFAULT_PROFILE
+    PROFILE=$DEFAULT_PROFILE
   fi
 fi
 
