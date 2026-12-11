@@ -9,3 +9,4 @@ apt:xdotool
 apt:sxhkd
 apt:feh
 apt:wmctrl
+apt:fontconfig
